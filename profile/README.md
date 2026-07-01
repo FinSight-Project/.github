@@ -132,6 +132,6 @@ EKS node groups can be scaled to zero outside working hours to avoid paying for 
 
 ## Contact
 
-Maintained by the FinSight-Project author — acct5734@gmail.com
+Maintained by the FinSight-Project author — butto.adan2@gmail.com
 
 Organization: [github.com/FinSight-Project](https://github.com/FinSight-Project)
